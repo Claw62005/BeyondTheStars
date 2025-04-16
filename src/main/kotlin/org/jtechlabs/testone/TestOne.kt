@@ -31,7 +31,7 @@ import net.neoforged.neoforge.registries.DeferredBlock
 import net.neoforged.neoforge.registries.DeferredHolder
 import net.neoforged.neoforge.registries.DeferredItem
 import net.neoforged.neoforge.registries.DeferredRegister
-import org.jtechlabs.testone.block.ModBlock
+import org.jtechlabs.testone.block.ModBlocks
 import org.jtechlabs.testone.item.ModItems
 import java.util.function.Consumer
 import java.util.function.Supplier
@@ -112,7 +112,7 @@ class TestOne {
         NeoForge.EVENT_BUS.register(this)
 
         ModItems.register(modEventBus)
-        ModBlock.register(modEventBus)
+        ModBlocks.register(modEventBus)
 
         // Register the item to a creative tab
         modEventBus.addListener(::addCreative)
@@ -142,6 +142,11 @@ class TestOne {
         if (event.tabKey === CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.BISMUTH)
             event.accept(ModItems.RAW_BISMUTH)
+        }
+
+        if (event.tabKey === CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.BISMUTH_BLOCK)
+            event.accept(ModBlocks.BISMUTH_ORE)
         }
     }
 
