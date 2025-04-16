@@ -1,4 +1,4 @@
-package com.example.examplemod
+package org.jtechlabs.testone
 
 import com.mojang.logging.LogUtils
 import net.minecraft.client.Minecraft
@@ -35,25 +35,25 @@ import java.util.function.Consumer
 import java.util.function.Supplier
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
-@Mod(ExampleMod.MODID)
-class ExampleMod {
+@Mod(TestOne.MOD_ID)
+class TestOne {
     companion object {
         // Define mod id in a common place for everything to reference
-        const val MODID = "examplemod"
+        const val MOD_ID = "jtechlabstestone"
         // Directly reference a slf4j logger
         private val LOGGER = LogUtils.getLogger();
 
         // Create a Deferred Register to hold Blocks which will all be registered under the "examplemod" namespace
         val BLOCKS: DeferredRegister.Blocks = DeferredRegister.createBlocks(
-            MODID
+            MOD_ID
         )
         // Create a Deferred Register to hold Items which will all be registered under the "examplemod" namespace
         val ITEMS: DeferredRegister.Items = DeferredRegister.createItems(
-            MODID
+            MOD_ID
         )
         // Create a Deferred Register to hold CreativeModeTabs which will all be registered under the "examplemod" namespace
         val CREATIVE_MODE_TABS: DeferredRegister<CreativeModeTab> =
-            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID)
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MOD_ID)
 
         // Creates a new Block with the id "examplemod:example_block", combining the namespace and path
         val EXAMPLE_BLOCK: DeferredBlock<Block> =
@@ -82,7 +82,7 @@ class ExampleMod {
             })
 
         // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
-        @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = [Dist.CLIENT])
+        @EventBusSubscriber(modid = MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = [Dist.CLIENT])
         object ClientModEvents {
             @SubscribeEvent
             fun onClientSetup(event: FMLClientSetupEvent?) {
