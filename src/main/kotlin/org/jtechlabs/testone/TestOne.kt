@@ -31,6 +31,8 @@ import net.neoforged.neoforge.registries.DeferredBlock
 import net.neoforged.neoforge.registries.DeferredHolder
 import net.neoforged.neoforge.registries.DeferredItem
 import net.neoforged.neoforge.registries.DeferredRegister
+import org.jtechlabs.testone.block.ModBlock
+import org.jtechlabs.testone.item.ModItems
 import java.util.function.Consumer
 import java.util.function.Supplier
 
@@ -109,6 +111,9 @@ class TestOne {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this)
 
+        ModItems.register(modEventBus)
+        ModBlock.register(modEventBus)
+
         // Register the item to a creative tab
         modEventBus.addListener(::addCreative)
 
@@ -134,7 +139,10 @@ class TestOne {
 
     // Add the example block item to the building blocks tab
     private fun addCreative(event: BuildCreativeModeTabContentsEvent) {
-        if (event.tabKey === CreativeModeTabs.BUILDING_BLOCKS) event.accept(EXAMPLE_BLOCK_ITEM)
+        if (event.tabKey === CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.BISMUTH)
+            event.accept(ModItems.RAW_BISMUTH)
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
