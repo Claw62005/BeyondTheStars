@@ -28,6 +28,11 @@ class ModBlocks {
         public val BISMUTH_ORE: DeferredBlock<Block> = registerBlock("bismuth_ore",
             { -> DropExperienceBlock(UniformInt.of(2, 4),
                 BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().
+                sound(SoundType.STONE)) })
+
+        public val BISMUTH_DEEPSLATE_ORE: DeferredBlock<Block> = registerBlock("bismuth_deepslate_ore",
+            { -> DropExperienceBlock(UniformInt.of(3, 6),
+                BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().
                 sound(SoundType.DEEPSLATE)) })
 
         // functions to help with block creation

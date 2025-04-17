@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "jtechlabstestone:bismuth_block",
+    "jtechlabstestone:bismuth_ore",
+    "jtechlabstestone:bismuth_deepslate_ore"
+  ]
+}
