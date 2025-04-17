@@ -7,6 +7,7 @@ import net.neoforged.neoforge.registries.DeferredItem
 import net.neoforged.neoforge.registries.DeferredRegister
 import org.jtechlabs.testone.TestOne
 import java.util.function.Supplier
+import org.jtechlabs.testone.item.custom.ChiselItem
 
 class ModItems {
 
@@ -18,6 +19,9 @@ class ModItems {
 
         val RAW_BISMUTH: DeferredItem<Item> = ITEMS.register("raw_bismuth")
             { -> Item(Item.Properties())}
+
+        val CHISEL: DeferredItem<Item> = ITEMS.register("chisel")
+            { -> ChiselItem(Item.Properties().durability(32))}
 
         public fun register(eventBus: IEventBus) {
             ITEMS.register(eventBus)

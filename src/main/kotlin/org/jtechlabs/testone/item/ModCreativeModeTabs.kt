@@ -24,8 +24,9 @@ class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.jtechlabstestone.bismuth_items"))
                     .displayItems { itemDisplayParameters, output ->
                         output.accept(ModItems.BISMUTH)
-                        output.accept(ModItems.RAW_BISMUTH)}
-                    .build()})
+                        output.accept(ModItems.RAW_BISMUTH)
+                        output.accept(ModItems.CHISEL)
+                    }.build()})
 
         public val BISMUTH_BLOCKS_TAB: Supplier<CreativeModeTab> = CREATIVE_MODE_TAB.register("bismuth_blocks_tab",
             { ->
