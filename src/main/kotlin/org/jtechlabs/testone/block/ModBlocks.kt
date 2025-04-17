@@ -12,6 +12,7 @@ import net.neoforged.neoforge.common.data.SoundDefinition
 import net.neoforged.neoforge.registries.DeferredBlock
 import net.neoforged.neoforge.registries.DeferredRegister
 import org.jtechlabs.testone.TestOne
+import org.jtechlabs.testone.block.custom.MagicBlock
 import org.jtechlabs.testone.item.ModItems
 import java.util.function.Supplier
 
@@ -34,6 +35,9 @@ class ModBlocks {
             { -> DropExperienceBlock(UniformInt.of(3, 6),
                 BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().
                 sound(SoundType.DEEPSLATE)) })
+
+        public val MAGIC_BLOCK: DeferredBlock<Block> = registerBlock("magic_block",
+            { -> MagicBlock(BlockBehaviour.Properties.of().strength(2f).requiresCorrectToolForDrops()) })
 
         // functions to help with block creation
         private fun <T : Block> registerBlock(name: String, block: Supplier<T>): DeferredBlock<T> {
