@@ -3,6 +3,10 @@
   "item.jtechlabstestone.raw_bismuth": "Raw Bismuth",
 
   "block.jtechlabstestone.bismuth_block": "Block of Bismuth",
-  "block.jtechlabstestone.bismuth_ore": "Bismuth Ore"
+  "block.jtechlabstestone.bismuth_ore": "Bismuth Ore",
+
+
+  "creativetab.jtechlabstestone.bismuth_items": "Bismuth Items",
+  "creativetab.jtechlabstestone.bismuth_blocks": "Bismuth Blocks"
 
 }
