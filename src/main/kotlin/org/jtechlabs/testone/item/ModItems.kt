@@ -1,6 +1,9 @@
 package org.jtechlabs.testone.item
 
+import net.minecraft.network.chat.Component
 import net.minecraft.world.item.Item
+import net.minecraft.world.item.ItemStack
+import net.minecraft.world.item.TooltipFlag
 import net.neoforged.bus.EventBus
 import net.neoforged.bus.api.IEventBus
 import net.neoforged.neoforge.registries.DeferredItem
@@ -25,7 +28,14 @@ class ModItems {
             { -> ChiselItem(Item.Properties().durability(32))}
 
         val RADISH: DeferredItem<Item> = ITEMS.register("radish")
-            { -> Item(Item.Properties().food(ModFoodProperties.RADISH)) }
+            { -> object : Item(Item.Properties().food(ModFoodProperties.RADISH)) {
+                override fun appendHoverText(stack: ItemStack, context: TooltipContext, tooltipComponents: MutableList<Component?>,
+                                             tooltipFlag: TooltipFlag) {
+                    tooltipComponents.add(Component.translatable("tooltip.jtechlabstestone.radish.tooltip"))
+                    super.appendHoverText(stack, context, tooltipComponents, tooltipFlag)
+                    }
+                }
+            }
 
         val FROSTFIRE_ICE: DeferredItem<Item> = ITEMS.register("frostfire_ice")
             { -> FuelItem(Item.Properties(), 800)}

@@ -13,6 +13,13 @@
 
 
   "creativetab.jtechlabstestone.bismuth_items": "Bismuth Items",
-  "creativetab.jtechlabstestone.bismuth_blocks": "Bismuth Blocks"
+  "creativetab.jtechlabstestone.bismuth_blocks": "Bismuth Blocks",
+
+  "tooltip.jtechlabstestone.magic_block.tooltip": "This Block is very §9MAGICAL§r",
+  "tooltip.jtechlabstestone.chisel.shift_down": "This Item can chisel Blocks into Bricks",
+  "tooltip.jtechlabstestone.chisel": "Press §eShift§r for more Information",
+  "tooltip.jtechlabstestone.radish.tooltip": "Tastes really great!"
+
+
 
 }

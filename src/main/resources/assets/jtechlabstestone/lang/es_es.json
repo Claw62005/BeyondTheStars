@@ -13,6 +13,11 @@
 
 
   "creativetab.jtechlabstestone.bismuth_items": "Elementos de bismuto",
-  "creativetab.jtechlabstestone.bismuth_blocks": "Bloques de bismuto"
+  "creativetab.jtechlabstestone.bismuth_blocks": "Bloques de bismuto",
+
+  "tooltip.jtechlabstestone.magic_block.tooltip": "Este bloque es muy §9MAGICO§r!",
+  "tooltip.jtechlabstestone.chisel.shift_down": "Esta herramienta puede convertir bloques en ladrillos",
+  "tooltip.jtechlabstestone.chisel": "Pulsa §eShift§r para mas information",
+  "tooltip.jtechlabstestone.radish.tooltip": "Sabe genial!"
 
 }

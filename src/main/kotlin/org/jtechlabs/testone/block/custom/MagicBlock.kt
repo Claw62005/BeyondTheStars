@@ -45,8 +45,8 @@ class MagicBlock(properties: Properties) : Block(properties) {
     }
 
     override fun appendHoverText(
-        stack: ItemStack, context: Item.TooltipContext, tooltipComponents: List<Component?>, tooltipFlag: TooltipFlag) {
-        tooltipComponents.add(Component.translatable(""))
+        stack: ItemStack, context: Item.TooltipContext, tooltipComponents: MutableList<Component?>, tooltipFlag: TooltipFlag) {
+        tooltipComponents.add(Component.translatable("tooltip.jtechlabstestone.magic_block.tooltip"))
         super.appendHoverText(stack, context, tooltipComponents, tooltipFlag)
     }
 
