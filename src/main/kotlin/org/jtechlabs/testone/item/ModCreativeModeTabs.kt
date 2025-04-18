@@ -26,6 +26,7 @@ class ModCreativeModeTabs {
                         output.accept(ModItems.BISMUTH)
                         output.accept(ModItems.RAW_BISMUTH)
                         output.accept(ModItems.CHISEL)
+                        output.accept(ModItems.RADISH)
                     }.build()})
 
         public val BISMUTH_BLOCKS_TAB: Supplier<CreativeModeTab> = CREATIVE_MODE_TAB.register("bismuth_blocks_tab",

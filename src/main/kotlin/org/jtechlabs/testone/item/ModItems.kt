@@ -23,6 +23,9 @@ class ModItems {
         val CHISEL: DeferredItem<Item> = ITEMS.register("chisel")
             { -> ChiselItem(Item.Properties().durability(32))}
 
+        val RADISH: DeferredItem<Item> = ITEMS.register("radish",
+            { -> Item(Item.Properties().food(ModFoodProperties.RADISH)) })
+
         public fun register(eventBus: IEventBus) {
             ITEMS.register(eventBus)
 
