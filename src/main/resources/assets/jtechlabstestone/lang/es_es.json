@@ -1,0 +1,18 @@
+{
+  "item.jtechlabstestone.bismuth": "Bismuto",
+  "item.jtechlabstestone.raw_bismuth": "Bismuto en bruto",
+  "item.jtechlabstestone.chisel": "Cincel",
+  "item.jtechlabstestone.radish": "Rabano",
+  "item.jtechlabstestone.starlight_ashes": "Cenizas de luz de estrella",
+  "item.jtechlabstestone.frostfire_ice": "Hielo de fuego escarchado",
+
+  "block.jtechlabstestone.bismuth_block": "Bloque de bismuto",
+  "block.jtechlabstestone.bismuth_ore": "Mena de bismuto",
+  "block.jtechlabstestone.bismuth_deepslate_ore": "Mena de bismuto de pizarra profunda",
+  "block.jtechlabstestone.magic_block": "Bloque magico",
+
+
+  "creativetab.jtechlabstestone.bismuth_items": "Elementos de bismuto",
+  "creativetab.jtechlabstestone.bismuth_blocks": "Bloques de bismuto"
+
+}
