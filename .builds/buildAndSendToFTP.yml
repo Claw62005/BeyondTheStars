@@ -23,4 +23,4 @@ tasks:
   - send: |
       cd neoforge-1.21-base
       cd build/libs
-      ftp-upload -h ftp.byethost33.com -u b33_38909655 --password TheVeryGoodPassword -d htdocs ./*
+      ftp-upload -h ftp.byethost33.com -u b33_38909655 --password TheVeryGoodPassword -d htdocs jtechlabstestone-0.0.1.jar
