@@ -1,0 +1,23 @@
+{
+  "item.beyondthestars.bismuth": "Bismuto",
+  "item.beyondthestars.raw_bismuth": "Bismuto en bruto",
+  "item.beyondthestars.chisel": "Cincel",
+  "item.beyondthestars.radish": "Rabano",
+  "item.beyondthestars.starlight_ashes": "Cenizas de luz de estrella",
+  "item.beyondthestars.frostfire_ice": "Hielo de fuego escarchado",
+
+  "block.beyondthestars.lead_block": "Bloque de bismuto",
+  "block.beyondthestars.lead_ore": "Mena de bismuto",
+  "block.beyondthestars.lead_deepslate_ore": "Mena de bismuto de pizarra profunda",
+  "block.beyondthestars.magic_block": "Bloque magico",
+
+
+  "creativetab.beyondthestars.starry_items": "Elementos de bismuto",
+  "creativetab.beyondthestars.starry_ores": "Bloques de bismuto",
+
+  "tooltip.beyondthestars.magic_block.tooltip": "Este bloque es muy §9MAGICO§r!",
+  "tooltip.beyondthestars.chisel.shift_down": "Esta herramienta puede convertir bloques en ladrillos",
+  "tooltip.beyondthestars.chisel": "Pulsa §eShift§r para mas information",
+  "tooltip.beyondthestars.radish.tooltip": "Sabe genial!"
+
+}

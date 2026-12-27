@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "jtechlabstestone:bismuth_block",
-    "jtechlabstestone:bismuth_ore",
-    "jtechlabstestone:bismuth_deepslate_ore"
+    "beyondthestars:lead_block",
+    "beyondthestars:lead_ore",
+    "beyondthestars:lead_deepslate_ore"
   ]
 }

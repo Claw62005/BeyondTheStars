@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "jtechlabstestone:item/frostfire_ice"
-  }
-}
