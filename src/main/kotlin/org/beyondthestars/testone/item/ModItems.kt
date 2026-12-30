@@ -40,8 +40,7 @@ class ModItems {
             object : Item(Properties().food(ModFoodProperties.REHYDRATED_STEAK)) {
                 override fun appendHoverText(
                     stack: ItemStack, context: TooltipContext, tooltipComponents: MutableList<Component?>,
-                    tooltipFlag: TooltipFlag
-                ) {
+                    tooltipFlag: TooltipFlag) {
                     tooltipComponents.add(Component.translatable("tooltip.beyondthestars.rehydrated_steak.tooltip"))
                     super.appendHoverText(stack, context, tooltipComponents, tooltipFlag)
                 }
