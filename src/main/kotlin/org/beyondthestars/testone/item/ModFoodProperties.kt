@@ -8,8 +8,8 @@ import net.minecraft.world.food.FoodProperties
 class ModFoodProperties {
     companion object {
 
-        public val THERMAL_FOODPACK: FoodProperties = FoodProperties.Builder().nutrition(3).saturationModifier(0.25f)
-            .effect( { -> MobEffectInstance(MobEffects.HEALTH_BOOST, 400) }, 0.35f) .build()
+        public val THERMAL_FOODPACK: FoodProperties = FoodProperties.Builder().nutrition(5).saturationModifier(0.5f)
+            .effect( { -> MobEffectInstance(MobEffects.HEALTH_BOOST, 400) }, 1.0f) .build()
     }
 
 }
