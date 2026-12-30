@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "B": {
+      "item": "beyondthestars:thermal_foodpack",
+    }
+  },
+  "pattern": [
+    "BW ",
+    "   ",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "beyondthestars:rehydrated_steak"
+  }
+}
