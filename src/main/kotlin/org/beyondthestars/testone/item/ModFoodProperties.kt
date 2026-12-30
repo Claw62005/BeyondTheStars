@@ -8,10 +8,10 @@ import net.minecraft.world.food.FoodProperties
 class ModFoodProperties {
     companion object {
 
-        public val REHYDRATED_STEAK: FoodProperties = FoodProperties.Builder().nutrition(7).saturationModifier(0.5f)
-            .effect({ -> MobEffectInstance(MobEffects.HEALTH_BOOST, 400) }, 1.0f).build()
+        public val REHYDRATED_STEAK: FoodProperties = FoodProperties.Builder().nutrition(5).saturationModifier(2.0f)
+            .effect({ -> MobEffectInstance(MobEffects.HEALTH_BOOST, 1600) }, 1.0f).build()
 
-        public val THERMAL_FOODPACK: FoodProperties = FoodProperties.Builder().nutrition(5).saturationModifier(0.35f)
+        public val THERMAL_FOODPACK: FoodProperties = FoodProperties.Builder().nutrition(3).saturationModifier(0.5f)
             .effect({ -> MobEffectInstance(MobEffects.POISON, 400) }, 0.8f).build()
     }
 }
