@@ -10,9 +10,9 @@
     }
   },
   "pattern": [
-    " P ",
-    "PSP",
-    " P "
+    "PS ",
+    "   ",
+    "   "
   ],
   "result": {
     "count": 1,
