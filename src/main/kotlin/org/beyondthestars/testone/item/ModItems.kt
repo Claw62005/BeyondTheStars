@@ -16,10 +16,10 @@ class ModItems {
     companion object {
         val ITEMS: DeferredRegister.Items = DeferredRegister.createItems(TestOne.MOD_ID)
 
-        val BISMUTH: DeferredItem<Item> = ITEMS.register("bismuth")
+        val LEAD_INGOT: DeferredItem<Item> = ITEMS.register("lead_ingot")
             { -> Item(Item.Properties()) }
 
-        val RAW_BISMUTH: DeferredItem<Item> = ITEMS.register("raw_bismuth")
+        val RAW_LEAD: DeferredItem<Item> = ITEMS.register("raw_lead")
             { -> Item(Item.Properties())}
 
         val CHISEL: DeferredItem<Item> = ITEMS.register("chisel")

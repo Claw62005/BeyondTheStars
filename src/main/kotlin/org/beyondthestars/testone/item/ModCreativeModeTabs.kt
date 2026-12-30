@@ -18,11 +18,11 @@ class ModCreativeModeTabs {
 
         public val STARRY_ITEMS_TAB: Supplier<CreativeModeTab> = CREATIVE_MODE_TAB.register("starry_items_tab",
             { ->
-                CreativeModeTab.builder().icon({ -> ItemStack(ModItems.BISMUTH.get())})
+                CreativeModeTab.builder().icon({ -> ItemStack(ModItems.LEAD_INGOT.get())})
                     .title(Component.translatable("creativetab.beyondthestars.starry_items"))
                     .displayItems { itemDisplayParameters, output ->
-                        output.accept(ModItems.BISMUTH)
-                        output.accept(ModItems.RAW_BISMUTH)
+                        output.accept(ModItems.LEAD_INGOT)
+                        output.accept(ModItems.RAW_LEAD)
                         output.accept(ModItems.CHISEL)
                         output.accept(ModItems.RADISH)
                         output.accept(ModItems.FROSTFIRE_ICE)
@@ -31,7 +31,7 @@ class ModCreativeModeTabs {
 
         public val STARRY_ORES_TAB: Supplier<CreativeModeTab> = CREATIVE_MODE_TAB.register("starry_ores_tab",
             { ->
-                CreativeModeTab.builder().icon({ -> ItemStack(ModItems.BISMUTH.get())})
+                CreativeModeTab.builder().icon({ -> ItemStack(ModItems.LEAD_INGOT.get())})
                     .title(Component.translatable("creativetab.beyondthestars.starry_ores"))
                     .withTabsBefore(ResourceLocation.fromNamespaceAndPath(TestOne.MOD_ID, "starry_items_tab"))
                     .displayItems { itemDisplayParameters, output ->

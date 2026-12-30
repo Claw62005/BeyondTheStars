@@ -1,9 +1,4 @@
-# Minecraft 1.21 neoForge base
+Thank you for downloading
+Create: Beyond The Stars!
 
-[![builds.sr.ht status](https://builds.sr.ht/~jtech-labs.svg)](https://builds.sr.ht/~jtech-labs?)
-
-This repository is a serves as a base/template for anyone who wants to create a mod for Minecraft 1.21 with neoForge
-using Kotlin
-
-Thanks to [this tutorial playlist](https://www.youtube.com/playlist?list=PLKGarocXCE1G6CQOoiYdMVx-E1d9F_itF) for the
-original java code!
+Enjoy your journey to the starlit night, and send logs to the Discord if you encounter bugs!

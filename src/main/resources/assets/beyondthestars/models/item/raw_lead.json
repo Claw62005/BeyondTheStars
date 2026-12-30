@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "beyondthestars:item/bismuth"
+    "layer0": "beyondthestars:item/raw_lead"
   }
 }

@@ -32,7 +32,7 @@ class MagicBlock(properties: Properties) : Block(properties) {
 
         val itemEntity = entity as? ItemEntity
         if (itemEntity != null) {
-            if (itemEntity.getItem().getItem() == ModItems.RAW_BISMUTH.get()) {
+            if (itemEntity.getItem().getItem() == ModItems.RAW_LEAD.get()) {
                 itemEntity.setItem(ItemStack(Items.DIAMOND, itemEntity.getItem().getCount()))
             }
 

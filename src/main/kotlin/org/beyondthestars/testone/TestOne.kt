@@ -107,8 +107,8 @@ class TestOne {
     // Add the example block item to the building blocks tab
     private fun addCreative(event: BuildCreativeModeTabContentsEvent) {
         if (event.tabKey === CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.BISMUTH)
-            event.accept(ModItems.RAW_BISMUTH)
+            event.accept(ModItems.LEAD_INGOT)
+            event.accept(ModItems.RAW_LEAD)
         }
 
         if (event.tabKey === CreativeModeTabs.BUILDING_BLOCKS) {
