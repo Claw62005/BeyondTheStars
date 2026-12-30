@@ -35,6 +35,18 @@ class ModItems {
                 }
             }
 
+        val REHYDRATED_STEAK: DeferredItem<Item> = ITEMS.register("rehydrated_steak")
+        { ->
+            object : Item(Properties().food(ModFoodProperties.REHYDRATED_STEAK)) {
+                override fun appendHoverText(
+                    stack: ItemStack, context: TooltipContext, tooltipComponents: MutableList<Component?>,
+                    tooltipFlag: TooltipFlag
+                ) {
+                    tooltipComponents.add(Component.translatable("tooltip.beyondthestars.rehydrated_steak.tooltip"))
+                    super.appendHoverText(stack, context, tooltipComponents, tooltipFlag)
+                }
+            }
+        }
         val FROSTFIRE_ICE: DeferredItem<Item> = ITEMS.register("frostfire_ice")
             { -> FuelItem(Item.Properties(), 800)}
         val STARLIGHT_ASHES: DeferredItem<Item> = ITEMS.register("starlight_ashes")
