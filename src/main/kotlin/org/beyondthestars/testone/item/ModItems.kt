@@ -25,11 +25,11 @@ class ModItems {
         val CHISEL: DeferredItem<Item> = ITEMS.register("chisel")
             { -> ChiselItem(Item.Properties().durability(32))}
 
-        val RADISH: DeferredItem<Item> = ITEMS.register("radish")
-            { -> object : Item(Properties().food(ModFoodProperties.RADISH)) {
+        val THERMAL_FOODPACK: DeferredItem<Item> = ITEMS.register("thermal_foodpack")
+            { -> object : Item(Properties().food(ModFoodProperties.THERMAL_FOODPACK)) {
                 override fun appendHoverText(stack: ItemStack, context: TooltipContext, tooltipComponents: MutableList<Component?>,
                                              tooltipFlag: TooltipFlag) {
-                    tooltipComponents.add(Component.translatable("tooltip.beyondthestars.radish.tooltip"))
+                    tooltipComponents.add(Component.translatable("tooltip.beyondthestars.thermal_foodpack.tooltip"))
                     super.appendHoverText(stack, context, tooltipComponents, tooltipFlag)
                     }
                 }

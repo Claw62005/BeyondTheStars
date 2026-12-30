@@ -2,7 +2,7 @@
   "item.beyondthestars.lead_ingot": "Bismuto",
   "item.beyondthestars.raw_lead": "Bismuto en bruto",
   "item.beyondthestars.chisel": "Cincel",
-  "item.beyondthestars.radish": "Rabano",
+  "item.beyondthestars.thermal_foodpack": "Rabano",
   "item.beyondthestars.starlight_ashes": "Cenizas de luz de estrella",
   "item.beyondthestars.frostfire_ice": "Hielo de fuego escarchado",
 
@@ -18,6 +18,6 @@
   "tooltip.beyondthestars.magic_block.tooltip": "Este bloque es muy §9MAGICO§r!",
   "tooltip.beyondthestars.chisel.shift_down": "Esta herramienta puede convertir bloques en ladrillos",
   "tooltip.beyondthestars.chisel": "Pulsa §eShift§r para mas information",
-  "tooltip.beyondthestars.radish.tooltip": "Sabe genial!"
+  "tooltip.beyondthestars.thermal_foodpack.tooltip": "Sabe genial!"
 
 }

@@ -24,7 +24,7 @@ class ModCreativeModeTabs {
                         output.accept(ModItems.LEAD_INGOT)
                         output.accept(ModItems.RAW_LEAD)
                         output.accept(ModItems.CHISEL)
-                        output.accept(ModItems.RADISH)
+                        output.accept(ModItems.THERMAL_FOODPACK)
                         output.accept(ModItems.FROSTFIRE_ICE)
                         output.accept(ModItems.STARLIGHT_ASHES)
                     }.build()})

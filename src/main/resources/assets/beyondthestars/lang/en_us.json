@@ -2,7 +2,7 @@
   "item.beyondthestars.lead_ingot": "Lead Ingot",
   "item.beyondthestars.raw_lead": "Raw Lead",
   "item.beyondthestars.chisel": "Chisel",
-  "item.beyondthestars.radish": "Radish",
+  "item.beyondthestars.thermal_foodpack": "Thermal Foodpack",
   "item.beyondthestars.starlight_ashes": "Starlight ashes",
   "item.beyondthestars.frostfire_ice": "Frostfire ice",
 
@@ -18,7 +18,7 @@
   "tooltip.beyondthestars.magic_block.tooltip": "This Block is very §9MAGICAL§r",
   "tooltip.beyondthestars.chisel.shift_down": "This Item can chisel Blocks into Bricks",
   "tooltip.beyondthestars.chisel": "Press §eShift§r for more Information",
-  "tooltip.beyondthestars.radish.tooltip": "Tastes really great!"
+  "tooltip.beyondthestars.thermal_foodpack.tooltip": "Tastes really great!"
 
 
 

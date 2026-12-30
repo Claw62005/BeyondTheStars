@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "beyondthestars:item/radish"
+    "layer0": "beyondthestars:item/thermal_foodpack"
   }
 }
