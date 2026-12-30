@@ -51,7 +51,7 @@ class ModItems {
         val STARLIGHT_ASHES: DeferredItem<Item> = ITEMS.register("starlight_ashes")
         { -> Item(Item.Properties())}
 
-        public fun register(eventBus: IEventBus) {
+        fun register(eventBus: IEventBus) {
             ITEMS.register(eventBus)
 
         }
