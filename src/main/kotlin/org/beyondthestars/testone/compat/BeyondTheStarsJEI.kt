@@ -25,11 +25,6 @@ import org.beyondthestars.testone.TestOne
 import org.beyondthestars.testone.item.ModItems
 import net.neoforged.fml.ModList
 
-if (modlist.get().isLoaded("jei"))
-    TargetModCompat.init()
-}
-
-
 class BeyondTheStarsJEI : IModPlugin {
 
     override fun getPluginUid(): ResourceLocation =
