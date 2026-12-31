@@ -22,8 +22,13 @@ import net.minecraft.world.item.crafting.ShapedRecipePattern
 import net.minecraft.world.item.crafting.SmithingRecipe
 import net.minecraft.world.item.crafting.SmithingTransformRecipe
 import org.beyondthestars.testone.TestOne
-import org.beyondthestars.testone.item.ModItems.Companion.register
 import org.beyondthestars.testone.item.ModItems
+import net.neoforged.fml.ModList
+
+if (modlist.get().isLoaded("jei"))
+    TargetModCompat.init()
+}
+
 
 class BeyondTheStarsJEI : IModPlugin {
 
