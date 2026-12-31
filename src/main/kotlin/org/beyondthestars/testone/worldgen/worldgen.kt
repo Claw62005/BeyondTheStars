@@ -5,12 +5,12 @@ import net.minecraft.data.worldgen.BootstrapContext
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.resources.ResourceKey
 import net.minecraft.tags.BlockTags
+import net.minecraft.tags.TagKey
 import net.minecraft.util.valueproviders.UniformInt
 import net.minecraft.world.level.Level.OVERWORLD
 import net.minecraft.world.level.dimension.BuiltinDimensionTypes
 import net.minecraft.world.level.dimension.DimensionType
 import net.minecraft.world.level.dimension.DimensionType.MonsterSettings
-import net.minecraft.tags.TagKey
 import java.util.OptionalLong
 
 object ModDimensions {
