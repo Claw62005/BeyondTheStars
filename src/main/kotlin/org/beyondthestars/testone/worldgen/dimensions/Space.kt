@@ -11,11 +11,11 @@ object ModDimensions {
 
     val CUSTOM_DIM_KEY: ResourceKey<Level> = ResourceKey.create(
         Registries.DIMENSION,
-        ResourceLocation.fromNamespaceAndPath(MOD_ID, "Space")
+        ResourceLocation.fromNamespaceAndPath(MOD_ID, "space")
     )
 
         val CUSTOM_DIM_TYPE: ResourceKey<DimensionType> = ResourceKey.create(
             Registries.DIMENSION_TYPE,
-            ResourceLocation.fromNamespaceAndPath(MOD_ID, "Space")
+            ResourceLocation.fromNamespaceAndPath(MOD_ID, "space")
         )
 }
