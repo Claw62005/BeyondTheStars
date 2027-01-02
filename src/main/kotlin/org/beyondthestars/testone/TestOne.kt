@@ -21,6 +21,7 @@ import net.neoforged.neoforge.common.NeoForge
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent
 import net.neoforged.neoforge.event.server.ServerStartingEvent
 import net.neoforged.neoforge.registries.DeferredRegister
+import net.neoforged.neoforge.event.tick.LevelTickEvent
 import org.beyondthestars.testone.block.ModBlocks
 import org.beyondthestars.testone.item.ModCreativeModeTabs
 import org.beyondthestars.testone.item.ModItems
