@@ -20,7 +20,11 @@
   "tooltip.beyondthestars.chisel.shift_down": "This Item can chisel Blocks into Bricks",
   "tooltip.beyondthestars.chisel": "Press §eShift§r for more Information",
   "tooltip.beyondthestars.thermal_foodpack.tooltip": "Probably add water first..",
-  "tooltip.beyondthestars.rehydrated_steak.tooltip": "Delicious for exo-atmospheric travel!"
+  "tooltip.beyondthestars.rehydrated_steak.tooltip": "Delicious for exo-atmospheric travel!",
+
+  "dimension.beyondthestars.space": "Space",
+
+  "biome.beyondthestars.empty_space": "Endless Void"
 
 
 
