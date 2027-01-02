@@ -1,11 +1,16 @@
 {
   "type": "beyondthestars:space",
   "generator": {
-    "type": "noise",
-    "biome_source": {
-      "type": "fixed",
-      "biome": "minecraft:plains"
-    },
-    "settings": "minecraft:overworld"
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:plains",
+      "layers": [
+        {
+          "block": "minecraft:barrier",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
   }
 }
