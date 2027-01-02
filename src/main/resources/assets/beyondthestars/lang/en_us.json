@@ -1,11 +1,11 @@
 {
   "item.beyondthestars.lead_ingot": "Lead Ingot",
   "item.beyondthestars.raw_lead": "Raw Lead",
-  "item.beyondthestars.chisel": "Chisel",
   "item.beyondthestars.thermal_foodpack": "Thermal Foodpack",
   "item.beyondthestars.rehydrated_steak": "Rehydrated Steak",
   "item.beyondthestars.starlight_ashes": "Placeholder",
   "item.beyondthestars.frostfire_ice": "Placeholder",
+  "item.beyondthestars.chisel": "Placeholder",
 
   "block.beyondthestars.lead_block": "Block of Lead",
   "block.beyondthestars.lead_ore": "Lead Ore",
